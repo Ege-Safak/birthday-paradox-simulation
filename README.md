@@ -1,2 +1,4 @@
 # birthday-paradox-simulation
-A birthday paradox simulation with custom day count, room size and simulation count.
+A [birthday paradox](https://en.wikipedia.org/wiki/Birthday_problem) simulation with custom day count, room size and simulation count.
+
+Example: Input 365, 23 and 1000 to get approximately 50%.
